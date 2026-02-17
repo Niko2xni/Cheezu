@@ -1,0 +1,72 @@
+<resources>
+
+    <!-- ===== Base Theme (shared by all sets) ===== -->
+    <style name="BaseAppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Put shared colors, font, etc., here -->
+    </style>
+
+    <!-- ===== Theme Set 1 (Fun) ===== -->
+    <style name="Theme1_Loading" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/loadingfun</item>
+    </style>
+    <style name="Theme1_Main" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mainfun</item>
+    </style>
+    <style name="Theme1_Camerax" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme1_Settings" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/settingsbg</item>
+    </style>
+    <style name="Theme1_AboutUs" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/funabotus</item>
+    </style>
+    <style name="Theme1_CameraActivity" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme1_Filters" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme1_Description" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme1_Developers" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme1_ToolUsed" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+
+    <!-- ===== Theme Set 2 (Minimalistic) ===== -->
+    <style name="Theme2_Loading" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/minimalist</item>
+    </style>
+    <style name="Theme2_Main" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/minitf</item>
+    </style>
+    <style name="Theme2_Camerax" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mincam</item>
+    </style>
+    <style name="Theme2_Settings" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/minset</item>
+    </style>
+    <style name="Theme2_AboutUs" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/aboutmin</item>
+    </style>
+    <style name="Theme2_Filters" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mincam</item>
+    </style>
+    <style name="Theme2_CameraActivity" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/camerabgfinal</item>
+    </style>
+    <style name="Theme2_Description" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mingeneralbg</item>
+    </style>
+    <style name="Theme2_Developers" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mingeneralbg</item>
+    </style>
+    <style name="Theme2_ToolUsed" parent="BaseAppTheme">
+        <item name="android:windowBackground">@drawable/mingeneralbg</item>
+    </style>
+
+</resources>
